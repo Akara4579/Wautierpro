@@ -16,7 +16,6 @@ GITHUB_TOKEN = os.getenv("GITHUB_PAT")
 # DUA SOURCE PLAYLIST
 SOURCE_URLS = [
     "https://raw.githubusercontent.com/Xaffin/-/refs/heads/main/%E0%B8%A3%E0%B9%88%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%A2",
-
     "https://raw.githubusercontent.com/Xaffin/-/refs/heads/main/%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C",
 ]
 
@@ -157,8 +156,11 @@ def add_footer(text: str, filename: str, expired: bool) -> str:
     else:
         billed = f"😎{filename}| lynk.id/magelife😎"
 
+    # Pastikan tidak ada header #EXTM3U di bagian atas.
+    cleaned = clean_source(text)
+
     return (
-        f"{strip_footer(text)}\n\n"
+        f"{cleaned}\n\n"
         f'#EXTM3U billed-msg="{billed}"\n'
     )
 
@@ -263,10 +265,11 @@ def get_source_content(url: str) -> Optional[str]:
 
 def clean_source(text: str) -> str:
 
+    # Hapus footer lama
     text = strip_footer(text)
 
-    # Hapus header M3U dari setiap source.
-    # Header utama akan dibuat satu kali saat penggabungan.
+    # Hapus SEMUA baris header #EXTM3U
+    # Termasuk header biasa maupun header dengan atribut.
     text = re.sub(
         r"(?im)^\s*#EXTM3U(?:\s+.*)?\s*$",
         "",
@@ -290,27 +293,39 @@ def get_combined_sources() -> Optional[str]:
 
         content = get_source_content(url)
 
-        # Jangan update jika salah satu source gagal.
-        # Mencegah playlist kehilangan sebagian konten.
+        # Jika salah satu source gagal,
+        # jangan mengubah repository.
         if content is None:
 
             print("❌ Sinkronisasi dibatalkan karena source gagal.")
             return None
 
-        combined.append(clean_source(content))
+        cleaned = clean_source(content)
 
-    # Gabungkan kedua source.
-    final_content = "#EXTM3U\n\n" + "\n\n".join(
+        if not cleaned or "#EXTINF" not in cleaned.upper():
+
+            print(f"❌ Source {index} tidak memiliki konten playlist valid.")
+            return None
+
+        combined.append(cleaned)
+
+    # GABUNGKAN TANPA HEADER #EXTM3U
+    final_content = "\n\n".join(
         part for part in combined if part
     )
 
-    if "#EXTINF" not in final_content.upper():
+    # Validasi hasil akhir
+    if not final_content or "#EXTINF" not in final_content.upper():
 
         print("❌ Hasil penggabungan tidak valid.")
         return None
 
+    # Pastikan tidak ada header tersisa di awal
+    final_content = clean_source(final_content)
+
     print("\n===================================")
     print("✅ SEMUA SOURCE BERHASIL DIGABUNG")
+    print("✅ TANPA HEADER #EXTM3U DI AWAL")
     print(f"Total source: {len(combined)}")
     print(f"Total karakter: {len(final_content)}")
     print("===================================")
@@ -369,6 +384,9 @@ def update_file(repo, name: str, base_text: str):
 
         content_body = base_text
 
+    # Bersihkan header sebelum menambahkan footer
+    content_body = clean_source(content_body)
+
     new_content = add_footer(
         content_body,
         name,
@@ -423,6 +441,7 @@ def update_file(repo, name: str, base_text: str):
         else:
 
             print(f"❌ {name} gagal update: {e}")
+            raise
 
 
 # ==================================================
@@ -435,6 +454,8 @@ def main():
 
         print("❌ GITHUB_PAT belum diatur")
         return
+
+    g = None
 
     try:
 
@@ -460,6 +481,9 @@ def main():
 
             print("❌ Tidak ada data source. Tidak ada file yang diubah.")
             return
+
+        # Validasi: tidak boleh ada #EXTM3U di bagian atas
+        base_src = clean_source(base_src)
 
         print("\n📂 Membaca file repository...")
 
@@ -509,6 +533,11 @@ def main():
     except Exception as e:
 
         print(f"\n❌ ERROR UTAMA: {e}")
+
+    finally:
+
+        if g is not None:
+            g.close()
 
 
 # ==================================================
