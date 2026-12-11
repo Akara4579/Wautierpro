@@ -1,3 +1,5 @@
+#EXTM3U
+
 เพจไม่พร้อมใช้งาน
 
 
@@ -4322,12 +4324,7 @@ http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4u4x_zFdV0_80DKD8yScR60
 
 
 ===========TRIAL
-#EXTM3U
 
-
-
-
-============================================================================================
 FIXED TAB-FIXED TAB-FIXED TAB-FIXED TAB-FIXED TAB-FIXED TAB-FIXED TAB-FIXED TAB | 13/10/2026 🕰️🕰️⏰
 ============================================================================================
 
@@ -8525,7 +8522,6 @@ LOGO LAMA https://i.imgur.com/0GiICTY.jpeg
 
 
 ====
-#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/id.xml"
 
 #EXTINF:-1 group-logo="https://i.imgur.com/hgyPQif.png",HBO
 
@@ -8533,8 +8529,6 @@ LOGO LAMA https://i.imgur.com/0GiICTY.jpeg
 ############################
 ##### ===== DC1 ===== ######
 ############################
-#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/id.xml"
-
 
 =================================================================
 #EXTINF:-1 xui-id="17" tvg-id="" tvg-name="HBO" tvg-logo="https://i.imgur.com/hgyPQif.png" group-title="HBO;FILM",🍿 HBOᴴᴰ
@@ -14274,5 +14268,231 @@ dgd
 
 
 sdd
+
+=====================
+PRIORITAS TAB
+=====================
+#EXTINF:-1 group-logo="https://i.imgur.com/RvobcWg.jpeg",⭐➡️PRIORITAS⬅️⭐
+
+#EXTINF:-1 tvg-id="Iheart80s" tvg-name="Iheart80s" tvg-logo="https://i.imgur.com/RvobcWg.jpeg" group-title="⭐➡️PRIORITAS⬅️⭐",📲 Wa 082219213334
+https://iheart-iheart80s-1-us.roku.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Iheart80s" tvg-name="Iheart80s" tvg-logo="https://i.imgur.com/RvobcWg.jpeg" group-title="⭐➡️PRIORITAS⬅️⭐",📲 Wa 082219213334
+https://iheart-iheart80s-1-us.roku.wurl.tv/playlist.m3u8
+
+=====================
+PRIORITAS TAB
+=====================
+⭐➡️EVENT | LIGA INGGRIS⬅️⭐
+#EXTINF:-1 group-logo="https://i.imgur.com/GFCcsw3.jpeg",⭐➡️EVENT | LIGA INGGRIS⬅️⭐
+
+=====================
+📆FULHAM Vs BRENFORT (12/12/26)
+=====================
+#EXTINF:-1 group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆FULHAM Vs BRENFORT (12/12/26)⭐ SKY SPORT 4 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Skynz4.m3u8
+
+=====================
+📆Ipswich Town vs Newcastle (12/12/26)
+=====================
+#EXTINF:-1 group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆Ipswich Town vs Newcastle (12/12/26)⭐ SKY SPORT 3 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Skynz3.m3u8
+
+=====================
+📆Liverpool vs Leeds United (12/12/26)
+=====================
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Liverpool vs Leeds United (12/12/26)⭐ (FUBO SPORT NETWORK)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Liverpool vs Leeds United (12/12/26)⭐ (PREMIER LEAGUE)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Liverpool vs Leeds United (12/12/26)⭐ (PREMIER LEAGUE DE)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
+
+#EXTINF:-1 group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆Liverpool vs Leeds United (12/12/26)⭐ SKY SPORT 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Skynz2.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Liverpool vs Leeds United (12/12/26)⭐(NPL)
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/NovaPL.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Liverpool vs Leeds United (12/12/26)⭐(MONOMAX 29)
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Liverpool vs Leeds United (12/12/26)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Liverpool vs Leeds United (12/12/26)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Liverpool vs Leeds United (12/12/26)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+⭐➡️EVENT | LALIGA⬅️⭐
+#EXTINF:-1 group-logo="https://i.imgur.com/qaEpIBs.jpeg",⭐➡️EVENT | LALIGA⬅️⭐
+=====================
+📆MULTI MATCH (12/12/26)
+=====================
+#EXTINF:0 tvg-id="BEINSPORT 1 [122]" tvg-logo="https://i.imgur.com/qaEpIBs.jpeg" group-title="⭐➡️EVENT | LALIGA⬅️⭐",📆3:00 Elche vs Sevilla (12/12/26)⭐Bein Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=122&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
+
+#EXTINF:0 tvg-id="BEINSPORT 1 [122]" tvg-logo="https://i.imgur.com/qaEpIBs.jpeg" group-title="⭐➡️EVENT | LALIGA⬅️⭐",📆20:00 Levante vs Deportivo Alavés (12/12/26)⭐Bein Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=122&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
+
+#EXTINF:0 tvg-id="BEINSPORT 1 [122]" tvg-logo="https://i.imgur.com/qaEpIBs.jpeg" group-title="⭐➡️EVENT | LALIGA⬅️⭐",📆22:15 Villarreal vs Rayo Vallecano (12/12/26)⭐Bein Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://adem1.serv00.net/vision/adem_vision2.php?id=122&type=license
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
+==
+#EXTINF:0 tvg-logo="https://i.imgur.com/qaEpIBs.jpeg" group-title="⭐➡️EVENT | LALIGA⬅️⭐",📆20:00 Levante vs Deportivo Alavés (12/12/26)⭐BEIN SPORT 2 AU
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/qaEpIBs.jpeg" group-title="⭐➡️EVENT | LALIGA⬅️⭐",📆22:15 Villarreal vs Rayo Vallecano (12/12/26)⭐BEIN SPORT 2 AU
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+⭐➡️EVENT | SERIE A⬅️⭐
+
+#EXTINF:-1 group-logo="https://i.imgur.com/p8vonJ1.jpeg",⭐➡️EVENT | SERIE A⬅️⭐
+
+=====================
+📆MULTI MATCH (12/12/26)
+=====================
+2:45 Udinese vs Frosinone
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆2:45 Udinese vs Frosinone (12/12/26)⭐BEIN SPORT 3 AU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆2:45 Udinese vs Frosinone (12/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+21:00
+Cagliari vs Venezia
+
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆21:00 Cagliari vs Venezia (12/12/26)⭐Eleven Sports 3 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven3.m3u8
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆2:45 Como vs Bologna (13/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆18:30 Lazio vs Roma (13/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆2:45 Napoli vs Milan (14/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆0:30 Atalanta vs Genoa (15/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆0:00 Lecce vs Sassuolo (13/12/26)⭐Eleven Sports 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven2.m3u8
+
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/p8vonJ1.jpeg" group-title="⭐➡️EVENT | SERIE A⬅️⭐",📆0:00 Parma vs Fiorentina (14/12/26)⭐Eleven Sports 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven2.m3u8
+
+====
+
+⭐➡️EVENT | BUNDESLIGA⬅️⭐
+
+#EXTINF:-1 group-logo="https://i.imgur.com/oCUxy8j.jpeg",⭐➡️EVENT | BUNDESLIGA⬅️⭐
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/oCUxy8j.jpeg" group-title="⭐➡️EVENT | BUNDESLIGA⬅️⭐",📆21:30 Borussia Dortmund vs Augsburg (12/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/oCUxy8j.jpeg" group-title="⭐➡️EVENT | BUNDESLIGA⬅️⭐",📆0:30 Borussia M'gladbach vs Eintracht Frankfurt (13/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports1nl.be" tvg-name="PL: Eleven Sports 1 HD" tvg-logo="https://i.imgur.com/oCUxy8j.jpeg" group-title="⭐➡️EVENT | BUNDESLIGA⬅️⭐",📆23:30 Hoffenheim vs Bayern München (13/12/26)⭐Eleven Sports 1 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven1.m3u8
+
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/oCUxy8j.jpeg" group-title="⭐➡️EVENT | BUNDESLIGA⬅️⭐",📆2:30 Hamburger SV vs Schalke 04 (12/12/26)⭐Eleven Sports 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven2.m3u8
+
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/oCUxy8j.jpeg" group-title="⭐➡️EVENT | BUNDESLIGA⬅️⭐",📆21:30 Köln vs RB Leipzig (12/12/26)⭐Eleven Sports 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven2.m3u8
+
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/oCUxy8j.jpeg" group-title="⭐➡️EVENT | BUNDESLIGA⬅️⭐",📆21:30 Mainz 05 vs Freiburg (13/12/26)⭐Eleven Sports 3 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven3.m3u8
+
+============
+
+⭐➡️EVENT | LIGUE 1⬅️⭐
+==========
+#EXTINF:-1 group-logo="https://i.imgur.com/WHfR5NP.jpeg",⭐➡️EVENT | LIGUE 1⬅️⭐
+
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆2:45 Nice vs Lens (13/12/26)⭐Eleven Sports 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven2.m3u8
+
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆21:00 Lorient vs Lille (13/12/26)⭐Eleven Sports 2 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven2.m3u8
+
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆2:45 Auxerre vs Toulouse (12/12/26)⭐Eleven Sports 3 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven3.m3u8
+
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆23:15 PSG vs Paris (12/12/26)⭐Eleven Sports 3 HD
+https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Eleven3.m3u8
 
 #EXTM3U billed-msg="😎WP19NOVEMBER2027PRO| lynk.id/magelife😎"
