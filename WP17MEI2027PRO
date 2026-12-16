@@ -11756,18 +11756,26 @@ LEAGUE CUP
 
 #EXTINF:-1 group-logo="https://i.imgur.com/vIE9nWJ.jpeg",BOLA | LEAGUE CUP 
 
-#EXTINF:0 group-title="BOLA | LEAGUE CUP " tvg-logo=https://i.imgur.com/vIE9nWJ.jpeg",⭐Manchester City vs Norwich City BEIN SPORT 2 AU
+#EXTINF:0 tvg-logo="https://i.imgur.com/vIE9nWJ.jpeg"" group-title="BOLA | LEAGUE CUP ",⭐BEIN SPORT 2 AU 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
-#EXTINF:-1 group-title="BOLA | LEAGUE CUP " tvg-logo=https://i.imgur.com/vIE9nWJ.jpeg",⭐Manchester City vs Norwich City BEIN SPORTS 2 (BRN)
-http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=242267&extension=ts&play_token=Zm6f5ZFVvM
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vIE9nWJ.jpeg"" group-title="BOLA | LEAGUE CUP ",⭐BEIN SPORT 3 AU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:0  group-title="BOLA | LEAGUE CUP " tvg-logo=https://i.imgur.com/vIE9nWJ.jpeg",⭐Manchester City vs Norwich City Arena Sport 3 (Croatia)(💫14926)
-https://ott.djdoolky76.io/api/streams/298/manifest.m3u8?
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vIE9nWJ.jpeg"" group-title="BOLA | LIGA INGGRIS",⭐ BEIN SPORTS 3 (BRN)
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=985129&extension=ts&play_token=TPQ8WmP7DF
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vIE9nWJ.jpeg"" group-title="BOLA | LIGA INGGRIS",⭐ BEIN SPORTS 2 (BRN)
+http://mag.tiger-ott.net:80/play/live.php?mac=00:1A:79:c0:0b:3f&stream=242267&extension=ts&play_token=Zm6f5ZFVvM
 
 
 #EXTINF:0 group-title="BOLA | LEAGUE CUP
@@ -14296,18 +14304,63 @@ https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Eleven3.m3
 
 ⭐➡️EVENT | LIGUE 1⬅️⭐
 ==========
-#EXTINF:-1 group-logo="https://i.imgur.com/WHfR5NP.jpeg",⭐➡️EVENT | LIGUE 1⬅️⭐
+#EXTINF:-1 group-logo="https://i.imgur.com/14ySem3.jpeg",⭐➡️EVENT | LIGUE 1⬅️⭐
 
-#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆2:45 Nice vs Lens (13/12/26)⭐Eleven Sports 2 HD
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆2:45 Nice vs Lens (13/12/26)⭐Eleven Sports 2 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Eleven2.m3u8
 
-#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆21:00 Lorient vs Lille (13/12/26)⭐Eleven Sports 2 HD
+#EXTINF:-1 tvg-id="elevensports2nl.be" tvg-name="PL: Eleven Sports 2 HD" tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆21:00 Lorient vs Lille (13/12/26)⭐Eleven Sports 2 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Eleven2.m3u8
 
-#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆2:45 Auxerre vs Toulouse (12/12/26)⭐Eleven Sports 3 HD
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆2:45 Auxerre vs Toulouse (12/12/26)⭐Eleven Sports 3 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Eleven3.m3u8
 
-#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/WHfR5NP.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆23:15 PSG vs Paris (12/12/26)⭐Eleven Sports 3 HD
+#EXTINF:-1 tvg-id="elevensports3.pl" tvg-name="PL: Eleven Sports 3 HD" tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | LIGUE 1⬅️⭐",📆23:15 PSG vs Paris (12/12/26)⭐Eleven Sports 3 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Eleven3.m3u8
+
+============
+⭐➡️EVENT | LEAGUE CUP⬅️⭐
+============
+#EXTINF:-1 group-logo="https://i.imgur.com/14ySem3.jpeg",⭐➡️EVENT | LEAGUE CUP⬅️⭐
+
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | LEAGUE CUP⬅️⭐",📆02:30 Crystal Palace vs Sunderland (17/12/26)⭐BEIN SPORT 2 AU (🏆AIOS)
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | LEAGUE CUP⬅️⭐",📆03:00 Liverpool vs AFC Bournemouth (17/12/26)⭐EIN SPORT 3 AU (🏆AIOS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+
+============
+⭐➡️EVENT | COPPA ITALIA⬅️⭐
+============
+#EXTINF:-1 group-logo="https://i.imgur.com/rVxplvk.png",⭐➡️EVENT | COPPA ITALIA⬅️⭐
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | COPPA ITALIA⬅️⭐",📆3:00 Napoli vs Fiorentina (17/12/26)⭐Ziggo 1
+https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Ziggo1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | COPPA ITALIA⬅️⭐",📆3:00 Napoli vs Fiorentina (17/12/26)⭐Ziggo 3
+https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Ziggo3.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | COPPA ITALIA⬅️⭐",📆3:00 Napoli vs Fiorentina (17/12/26)⭐🔥FUBO SPORT NETWORK🔥
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/14ySem3.jpeg" group-title="⭐➡️EVENT | COPPA ITALIA⬅️⭐",📆3:00 Napoli vs Fiorentina (17/12/26)⭐Premiere Sports 2 UK
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTM3U billed-msg="😎WP17MEI2027PRO| lynk.id/magelife😎"
