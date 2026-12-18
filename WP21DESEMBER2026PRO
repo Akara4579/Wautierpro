@@ -10268,6 +10268,29 @@ https://bintangstreaming.my.id/connect/index.m3u8?channel=bri2&type=m3u8
 https://bintangstreaming.my.id/connect/index.m3u8?channel=bri1&type=m3u8
 
 
+#EXTINF:-1 tvg-id="kltra_62b82316-ee93-4897-a582-b2491f690b3f_s1" tvg-name="🔴 [S1] Persita vs Persebaya Surabaya" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/KS6m2kDLyw-alBwraSvPZA_96x96.png" group-title="BOLA | BRI LIGA 1",🔴 [S1] Persita vs Persebaya Surabaya
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614468.m3u8?txSecret=a4be18f6819a984a7901e62fc533c17f&txTime=6B2531F1
+#EXTINF:-1 tvg-id="kltra_6f78f580-95ab-47ca-be3b-17b28d0fa111_s1" tvg-name="🔴 [S1] Bali United vs PSIM Yogyakarta" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/6jWWRbyJ1K3tu48xCP33Gg_96x96.png" group-title="BOLA | BRI LIGA 1",🔴 [S1] Bali United vs PSIM Yogyakarta
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614467.m3u8?txSecret=64cd06fb34d058f66208ebb3a07bb9eb&txTime=6B2531F1
+#EXTINF:-1 tvg-id="kltra_62b82316-ee93-4897-a582-b2491f690b3f_s1" tvg-name="🔴 [S1] Persita vs Persebaya Surabaya" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/KS6m2kDLyw-alBwraSvPZA_96x96.png" group-title="BOLA | BRI LIGA 1",🔴 [S1] Persita vs Persebaya Surabaya
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614468.m3u8?txSecret=a4be18f6819a984a7901e62fc533c17f&txTime=6B2531F1
+#EXTINF:-1 tvg-id="kltra_6f78f580-95ab-47ca-be3b-17b28d0fa111_s1" tvg-name="🔴 [S1] Bali United vs PSIM Yogyakarta" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/6jWWRbyJ1K3tu48xCP33Gg_96x96.png" group-title="BOLA | BRI LIGA 1",🔴 [S1] Bali United vs PSIM Yogyakarta
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614467.m3u8?txSecret=64cd06fb34d058f66208ebb3a07bb9eb&txTime=6B2531F1
+
+
+
 
 
 
@@ -14422,5 +14445,32 @@ https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+============
+⭐➡️EVENT | LIGA LOKAL ⬅️⭐
+============
+#EXTINF:-1 group-logo="",⭐➡️EVENT | LIGA LOKAL⬅️⭐
+
+
+#EXTINF:-1 tvg-id="kltra_62b82316-ee93-4897-a582-b2491f690b3f_s1" tvg-name="🔴 [S1] Persita vs Persebaya Surabaya" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/KS6m2kDLyw-alBwraSvPZA_96x96.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️⭐",🔴 [S1] Persita vs Persebaya Surabaya
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614468.m3u8?txSecret=a4be18f6819a984a7901e62fc533c17f&txTime=6B2531F1
+#EXTINF:-1 tvg-id="kltra_6f78f580-95ab-47ca-be3b-17b28d0fa111_s1" tvg-name="🔴 [S1] Bali United vs PSIM Yogyakarta" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/6jWWRbyJ1K3tu48xCP33Gg_96x96.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️⭐",🔴 [S1] Bali United vs PSIM Yogyakarta
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614467.m3u8?txSecret=64cd06fb34d058f66208ebb3a07bb9eb&txTime=6B2531F1
+#EXTINF:-1 tvg-id="kltra_62b82316-ee93-4897-a582-b2491f690b3f_s1" tvg-name="🔴 [S1] Persita vs Persebaya Surabaya" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/KS6m2kDLyw-alBwraSvPZA_96x96.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️⭐",🔴 [S1] Persita vs Persebaya Surabaya
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614468.m3u8?txSecret=a4be18f6819a984a7901e62fc533c17f&txTime=6B2531F1
+#EXTINF:-1 tvg-id="kltra_6f78f580-95ab-47ca-be3b-17b28d0fa111_s1" tvg-name="🔴 [S1] Bali United vs PSIM Yogyakarta" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/6jWWRbyJ1K3tu48xCP33Gg_96x96.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️⭐",🔴 [S1] Bali United vs PSIM Yogyakarta
+#EXTVLCOPT:http-referrer=https://player.online909.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
+https://live.vivo155.com/live/sd-1-4614467.m3u8?txSecret=64cd06fb34d058f66208ebb3a07bb9eb&txTime=6B2531F1
 
 #EXTM3U billed-msg="😎WP21DESEMBER2026PRO| lynk.id/magelife😎"
