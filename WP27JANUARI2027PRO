@@ -10277,6 +10277,11 @@ START | BRI LIGA 1
 ===========df
 
 #EXTINF:-1 group-logo="https://i.imgur.com/oM2YSxv.jpeg",BOLA | BRI LIGA 1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="BOLA | BRI LIGA 1",🛑LIVE 🎥0️
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://lxscore.com
+#EXTVLCOPT:http-referrer=https://lxscore.com/
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=bri3&type=m3u8
 
 
 
@@ -15231,6 +15236,13 @@ https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Eleven3.m3
 ============
 #EXTINF:-1 group-logo="",⭐➡️EVENT | LIGA LOKAL⬅️⭐
 
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="⭐➡️EVENT | LIGA LOKAL⬅️⭐",🛑LIVE 🎥0️
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://lxscore.com
+#EXTVLCOPT:http-referrer=https://lxscore.com/
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=bri3&type=m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oM2YSxv.jpeg" group-title="⭐➡️EVENT | LIGA LOKAL⬅️⭐",🛑LIVE 🎥1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://khano.nng.cloudns.us/live/m3u8/id/575eeb9f08dc8db.m3u8
@@ -15245,29 +15257,5 @@ http://line.4k-beast.top/ehZZtoP2AZdmcJJ/llCtpHFoxt/1505849
 http://ktpremium.world:2095/QPP44780988/1710/73617
 http://013tv.com:8080/F12744/346751ce/162138
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
-
-
-
-#EXTINF:-1 tvg-id="kltra_406cec92-0a75-4edb-8360-6260505_s1" tvg-name="🔴 [S1] Dewa United vs Bali United FC" tvg-logo="https://s.312977.com/data/d62abc92920756c36d92f9b3c844c24f.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️",🔴 [S1] Dewa United vs Bali United FC
-#EXTVLCOPT:http-referrer=https://player.online909.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-1-4614472.m3u8?txSecret=a927eed96aebc9e188f596eb82d72305&txTime=6B2A46C2
-#EXTINF:-1 tvg-id="kltra_7dbec4db-3405-4470-b43b-6260506_s1" tvg-name="🔴 [S1] PSIM Yogyakarta vs Garudayaksa FC" tvg-logo="https://s.312977.com/d758d1accd6ad1aa4cb31c5b5f13f9b3.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️",🔴 [S1] PSIM Yogyakarta vs Garudayaksa FC
-#EXTVLCOPT:http-referrer=https://player.online909.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-1-4614474.m3u8?txSecret=1248b6a1db17911af682436598b45835&txTime=6B2A4794
-
-#EXTINF:-1 tvg-id="kltra_406cec92-0a75-4edb-8360-6260505_s1" tvg-name="🔴 [S1] Dewa United vs Bali United FC" tvg-logo="https://s.312977.com/data/d62abc92920756c36d92f9b3c844c24f.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️",🔴 [S1] Dewa United vs Bali United FC
-#EXTVLCOPT:http-referrer=https://player.online909.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-1-4614472.m3u8?txSecret=a927eed96aebc9e188f596eb82d72305&txTime=6B2A46C2
-#EXTINF:-1 tvg-id="kltra_7dbec4db-3405-4470-b43b-6260506_s1" tvg-name="🔴 [S1] PSIM Yogyakarta vs Garudayaksa FC" tvg-logo="https://s.312977.com/d758d1accd6ad1aa4cb31c5b5f13f9b3.png" group-title="⭐➡️EVENT | LIGA LOKAL⬅️",🔴 [S1] PSIM Yogyakarta vs Garudayaksa FC
-#EXTVLCOPT:http-referrer=https://player.online909.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTHTTP:{"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36", "Referer": "https://player.online909.com/"}
-https://live.vivo155.com/live/sd-1-4614474.m3u8?txSecret=1248b6a1db17911af682436598b45835&txTime=6B2A4794
 
 #EXTM3U billed-msg="😎WP27JANUARI2027PRO| lynk.id/magelife😎"
