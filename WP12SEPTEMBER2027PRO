@@ -14100,31 +14100,65 @@ PRIORITAS TAB
 #EXTINF:-1 group-logo="https://i.imgur.com/GFCcsw3.jpeg",⭐➡️EVENT | LIGA INGGRIS⬅️⭐
 
 =====================
-📆Liverpool vs Leeds United (12/12/26)
+
 =====================
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Arsenal vs AFC Bournemouth (12/12/26)⭐ (FUBO SPORT NETWORK)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐(FUBO SPORT NETWORK) (30/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
 
-===FUBO
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Manchester City vs Hull City (19/12/2026)⭐ (FUBO SPORT NETWORK)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Aston Villa vs Liverpool ⭐(FUBO SPORT NETWORK) (31/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United (20/12/2026)⭐ (FUBO SPORT NETWORK)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Leeds United vs Everton ⭐(FUBO SPORT NETWORK) (02/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa (22/12/2026)⭐ (FUBO SPORT NETWORK)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Brighton & Hove Albion vs Manchester United ⭐(FUBO SPORT NETWORK) (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 AFC Bournemouth vs Aston Villa ⭐(FUBO SPORT NETWORK) (03/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester City vs Tottenham Hotspur ⭐(FUBO SPORT NETWORK) (03/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Arsenal vs Brentford ⭐(FUBO SPORT NETWORK) (06/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Leeds United vs Manchester City ⭐(FUBO SPORT NETWORK) (07/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Manchester United vs Newcastle United ⭐(FUBO SPORT NETWORK) (08/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
@@ -14132,198 +14166,105 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 https://raw.githubusercontent.com/tipikita/Lcm/refs/heads/main/Ling/Ch1.m3u8
 == PREMIER LEAGUE
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur (20/12/2026)⭐ (PREMIER LEAGUE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐(PREMIER LEAGUE) (30/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Nottingham Forest vs Everton (20/12/2026)⭐ (PREMIER LEAGUE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Leeds United vs Everton ⭐(PREMIER LEAGUE) (02/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United (20/12/2026)⭐ (PREMIER LEAGUE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Brighton & Hove Albion vs Manchester United ⭐(PREMIER LEAGUE) (02/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa (22/12/2026)⭐ (PREMIER LEAGUE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 AFC Bournemouth vs Aston Villa ⭐(PREMIER LEAGUE) (03/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool (27/12/2026)⭐ (PREMIER LEAGUE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Chelsea vs Newcastle United ⭐(PREMIER LEAGUE) (03/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City (27/12/2026)⭐ (PREMIER LEAGUE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester City vs Tottenham Hotspur ⭐(PREMIER LEAGUE) (03/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea (27/12/2026)⭐ (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest (27/12/2026)⭐ (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal (28/12/2026)⭐ (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City (30/12/2026)⭐ (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Manchester United vs Sunderland (31/12/2026)⭐ (PREMIER LEAGUE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
 
 
 == SKY SPORT 8NZ
 
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Brentford vs Newcastle United (19/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐(SKY SPORT PREMIER LEAGUE HD) (30/12/2026)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Manchester City vs Hull City (19/12/2026) ⭐(SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Leeds United vs Everton ⭐(SKY SPORT PREMIER LEAGUE HD) (02/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur (20/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Brighton & Hove Albion vs Manchester United ⭐(SKY SPORT PREMIER LEAGUE HD) (02/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Brighton & Hove Albion vs Ipswich Town (20/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Arsenal vs Ipswich Town ⭐(SKY SPORT PREMIER LEAGUE HD) (02/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Sunderland vs Crystal Palace (20/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 AFC Bournemouth vs Aston Villa ⭐(SKY SPORT PREMIER LEAGUE HD) (03/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United (20/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Chelsea vs Newcastle United ⭐(SKY SPORT PREMIER LEAGUE HD) (03/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa (22/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Aston Villa vs Leeds United (26/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool (27/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City (27/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea (27/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest (27/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal (28/12/2026)⭐ (SKY SPORT PREMIER LEAGUE HD)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester City vs Tottenham Hotspur ⭐(SKY SPORT PREMIER LEAGUE HD) (03/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Skynz8.m3u8
 
 
 ==PREMIER LEAGUE DE
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Brentford vs Newcastle United (19/12/2026)⭐ (PREMIER LEAGUE DE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐(PREMIER LEAGUE DE) (30/12/2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Manchester City vs Hull City (19/12/2026)⭐ (PREMIER LEAGUE DE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Leeds United vs Everton ⭐(PREMIER LEAGUE DE) (02/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur (20/12/2026)⭐ (PREMIER LEAGUE DE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 AFC Bournemouth vs Aston Villa ⭐(PREMIER LEAGUE DE) (03/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Brighton & Hove Albion vs Ipswich Town (20/12/2026)⭐ (PREMIER LEAGUE DE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Chelsea vs Newcastle United ⭐(PREMIER LEAGUE DE) (03/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United (20/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa (22/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Aston Villa vs Leeds United (26/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool (27/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City (27/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea (27/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest (27/12/2026)⭐ (PREMIER LEAGUE DE)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal (28/12/2026)⭐ (PREMIER LEAGUE DE)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester City vs Tottenham Hotspur ⭐(PREMIER LEAGUE DE) (03/01/2027)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=qd2MUJx2uKe8vQ1n81yoEA&e=2088940274&scheme=https
 
 ==NPL
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Brentford vs Newcastle United (19/12/2026)⭐(NPL)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐(NPL) (30/12/2026)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/NovaPL.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Manchester City vs Hull City (19/12/2026)⭐(NPL)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Leeds United vs Everton ⭐(NPL) (02/01/2027)
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/NovaPL.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Liverpool vs Tottenham Hotspur (20/12/2026)⭐(NPL)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/NovaPL.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)⭐(NPL)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/NovaPL.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Arsenal vs Manchester United (20/12/2026)⭐(NPL)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/NovaPL.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GFCcsw3.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆Chelsea vs Aston Villa (22/12/2026)⭐(NPL)
-https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/NovaPL.m3u8
 
 
 
@@ -14333,569 +14274,848 @@ https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
 ==USA
 
-
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎1️⃣USA Network (30/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎2️⃣USA Network (30/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎3️⃣USA Network tv14s. (30/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎4️⃣USA Network (30/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎5️⃣USA Network (30/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎6️⃣USA Network (30/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎7️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎8️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎9️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎10️⃣USA Network trytv. (30/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎11️⃣USA Network (30/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎12️⃣USA Network (30/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Brentford vs Newcastle United (19/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Hull City vs Leeds United ⭐💎13️⃣USA Network (30/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎1️⃣USA Network (30/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎2️⃣USA Network (30/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎3️⃣USA Network tv14s. (30/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎4️⃣USA Network (30/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎5️⃣USA Network (30/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎6️⃣USA Network (30/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎7️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎8️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎9️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎10️⃣USA Network trytv. (30/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎11️⃣USA Network (30/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎12️⃣USA Network (30/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Leeds United vs Fulham (19/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐💎13️⃣USA Network (30/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎1️⃣USA Network (30/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎2️⃣USA Network (30/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎3️⃣USA Network tv14s. (30/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎4️⃣USA Network (30/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎5️⃣USA Network (30/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎6️⃣USA Network (30/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎7️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎8️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎9️⃣USA Network (30/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎10️⃣USA Network trytv. (30/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎11️⃣USA Network (30/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎12️⃣USA Network (30/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Brighton & Hove Albion vs Ipswich Town (20/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Everton vs Manchester City ⭐💎13️⃣USA Network (30/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Chelsea vs Aston Villa (22/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Coventry City vs Brentford ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Aston Villa vs Leeds United (26/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Crystal Palace vs AFC Bournemouth ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Everton vs Sunderland (26/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Fulham vs Arsenal ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Coventry City vs Chelsea (27/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Manchester United vs Sunderland ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Manchester United vs Nottingham Forest (27/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆02:30 Newcastle United vs Nottingham Forest ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Everton vs Manchester City (30/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Aston Villa vs Liverpool ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎1️⃣USA Network (31/12/2026)
 http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎2️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎2️⃣USA Network (31/12/2026)
 http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎3️⃣USA Network tv14s. (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎3️⃣USA Network tv14s. (31/12/2026)
 http://tv14s.xyz:8080/BenA@443/443@6377/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎4️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎4️⃣USA Network (31/12/2026)
 http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎5️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎5️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎6️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎6️⃣USA Network (31/12/2026)
 http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎7️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎7️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎8️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎8️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎9️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎9️⃣USA Network (31/12/2026)
 http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣0️⃣USA Network trytv. (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎10️⃣USA Network trytv. (31/12/2026)
 http://trytv.icu:8080/96066144/96066144/10252
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣1️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎11️⃣USA Network (31/12/2026)
 http://p1.cvtv.xyz/usa?token=live
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣2️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎12️⃣USA Network (31/12/2026)
 http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
 
-#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",💎1️⃣3️⃣USA Network (📆Aston Villa vs Liverpool (31/12/2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:15 Ipswich Town vs Chelsea ⭐💎13️⃣USA Network (31/12/2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆03:00 Leeds United vs Everton ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆19:30 Brighton & Hove Albion vs Manchester United ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Arsenal vs Ipswich Town ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Brentford vs Crystal Palace ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Liverpool vs Coventry City ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Nottingham Forest vs Fulham ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎1️⃣USA Network (02/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎2️⃣USA Network (02/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎3️⃣USA Network tv14s. (02/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎4️⃣USA Network (02/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎5️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎6️⃣USA Network (02/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎7️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎8️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎9️⃣USA Network (02/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎10️⃣USA Network trytv. (02/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎11️⃣USA Network (02/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎12️⃣USA Network (02/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆22:00 Sunderland vs Hull City ⭐💎13️⃣USA Network (02/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎1️⃣USA Network (03/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎2️⃣USA Network (03/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎3️⃣USA Network tv14s. (03/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎4️⃣USA Network (03/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎5️⃣USA Network (03/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎6️⃣USA Network (03/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎7️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎8️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎9️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎10️⃣USA Network trytv. (03/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎11️⃣USA Network (03/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎12️⃣USA Network (03/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆00:30 AFC Bournemouth vs Aston Villa ⭐💎13️⃣USA Network (03/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎1️⃣USA Network (03/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎2️⃣USA Network (03/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎3️⃣USA Network tv14s. (03/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎4️⃣USA Network (03/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎5️⃣USA Network (03/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎6️⃣USA Network (03/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎7️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎8️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎9️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎10️⃣USA Network trytv. (03/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎11️⃣USA Network (03/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎12️⃣USA Network (03/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆21:00 Chelsea vs Newcastle United ⭐💎13️⃣USA Network (03/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎1️⃣USA Network (03/01/2027)
+http://kstv.us:8080/live/Ewee1234/21642695609/15905.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎2️⃣USA Network (03/01/2027)
+http://pulsetvpro.cc/live/hazel123/hazel123/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎3️⃣USA Network tv14s. (03/01/2027)
+http://tv14s.xyz:8080/BenA@443/443@6377/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎4️⃣USA Network (03/01/2027)
+http://moilist.ottolok.net/iptv/FX8YANKAXDBBEM/1101/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎5️⃣USA Network (03/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/354.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎6️⃣USA Network (03/01/2027)
+http://kwick.cc:80/live/karenaiken45@gmail.com/5945669915/353.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎7️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/RodrigoVivas/BQFVZK8HAc/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎8️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/595712.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎9️⃣USA Network (03/01/2027)
+http://dgda92.com:80/live/Barbara2301klim/PmfWsdpxRW/205618.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎10️⃣USA Network trytv. (03/01/2027)
+http://trytv.icu:8080/96066144/96066144/10252
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎11️⃣USA Network (03/01/2027)
+http://p1.cvtv.xyz/usa?token=live
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎12️⃣USA Network (03/01/2027)
+http://tkiptv.net:80/play/live.php?mac=00:1A:79:6d:5f:fe&stream=328966&extension=ts
+
+#EXTINF:-1 tvg-id="" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐" tvg-logo="https://i.imgur.com/GFCcsw3.jpeg",📆23:30 Manchester City vs Tottenham Hotspur ⭐💎13️⃣USA Network (03/01/2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTU3ODA4MTA1NDQ6Y2RubGl2ZXR2LnR2OmQxMTc2ZWE4NDdiZTY1YmEuMTkzYmMzMmY1NmJmNWIyMzc5YzE1MThjZDQ0ZDZiMmEzNzUxZjc5MGU3M2I0YjY0OWMzN2RkMTdlMjJiYmViMw
+
 
 ===STAR SPORT SELECT
 
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
 
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Manchester City vs Hull City ⭐Star Sports Select 1 HD (👑SBW) (19/12/2026)
+#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐Star Sports Select 1 HD (👑SBW) (30/12/2026)
 https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Manchester City vs Hull City ⭐Star Sports Select 1 (Airtel) (19/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐Star Sports Select 1 (Airtel) (30/12/2026)
 http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
 
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Manchester City vs Hull City ⭐STAR SPORTS SELECT 1 FHD✅ (19/12/2026)
+#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Tottenham Hotspur vs Brighton & Hove Albion ⭐STAR SPORTS SELECT 1 FHD✅ (30/12/2026)
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur ⭐Star Sports Select 1 FHD (👑TATAPLAY) (20/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur ⭐Star Sports Select 1 HD (👑SBW) (20/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur ⭐Star Sports Select 1 (Airtel) (20/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Liverpool vs Tottenham Hotspur ⭐STAR SPORTS SELECT 1 FHD✅ (20/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Brighton & Hove Albion vs Ipswich Town ⭐Star Sports Select 1 FHD (👑TATAPLAY) (20/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Brighton & Hove Albion vs Ipswich Town ⭐Star Sports Select 1 HD (👑SBW) (20/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Brighton & Hove Albion vs Ipswich Town ⭐Star Sports Select 1 (Airtel) (20/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Brighton & Hove Albion vs Ipswich Town ⭐STAR SPORTS SELECT 1 FHD✅ (20/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United ⭐Star Sports Select 1 FHD (👑TATAPLAY) (20/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United ⭐Star Sports Select 1 HD (👑SBW) (20/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United ⭐Star Sports Select 1 (Airtel) (20/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Arsenal vs Manchester United ⭐STAR SPORTS SELECT 1 FHD✅ (20/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa ⭐Star Sports Select 1 FHD (👑TATAPLAY) (22/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa ⭐Star Sports Select 1 HD (👑SBW) (22/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa ⭐Star Sports Select 1 (Airtel) (22/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Chelsea vs Aston Villa ⭐STAR SPORTS SELECT 1 FHD✅ (22/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Aston Villa vs Leeds United ⭐Star Sports Select 1 FHD (👑TATAPLAY) (26/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Aston Villa vs Leeds United ⭐Star Sports Select 1 HD (👑SBW) (26/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Aston Villa vs Leeds United ⭐Star Sports Select 1 (Airtel) (26/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆19:30 Aston Villa vs Leeds United ⭐STAR SPORTS SELECT 1 FHD✅ (26/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool ⭐Star Sports Select 1 FHD (👑TATAPLAY) (27/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool ⭐Star Sports Select 1 HD (👑SBW) (27/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool ⭐Star Sports Select 1 (Airtel) (27/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆00:30 Hull City vs Liverpool ⭐STAR SPORTS SELECT 1 FHD✅ (27/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City ⭐Star Sports Select 1 FHD (👑TATAPLAY) (27/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City ⭐Star Sports Select 1 HD (👑SBW) (27/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City ⭐Star Sports Select 1 (Airtel) (27/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:00 Newcastle United vs Manchester City ⭐STAR SPORTS SELECT 1 FHD✅ (27/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea ⭐Star Sports Select 1 FHD (👑TATAPLAY) (27/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea ⭐Star Sports Select 1 HD (👑SBW) (27/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea ⭐Star Sports Select 1 (Airtel) (27/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Coventry City vs Chelsea ⭐STAR SPORTS SELECT 1 FHD✅ (27/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest ⭐Star Sports Select 1 FHD (👑TATAPLAY) (27/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest ⭐Star Sports Select 1 HD (👑SBW) (27/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest ⭐Star Sports Select 1 (Airtel) (27/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆23:30 Manchester United vs Nottingham Forest ⭐STAR SPORTS SELECT 1 FHD✅ (27/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal ⭐Star Sports Select 1 FHD (👑TATAPLAY) (28/12/2026)
-http://mag.diamondtv.one:80/unur/rtdVDBNG2z/416134
-
-#EXTINF:-1 tvg-id="StarSportsSelect1.in@HD" tvg-logo="https://i.imgur.com/Mh9tKPx.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal ⭐Star Sports Select 1 HD (👑SBW) (28/12/2026)
-https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal ⭐Star Sports Select 1 (Airtel) (28/12/2026)
-http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373202&extension=ts&play_token=AT6eatSl46
-
-#EXTINF:-1 tvg-id="sportsstarsportsselect1fhd" tvg-name="SPORTS - STAR SPORTS SELECT 1 FHD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:00 Crystal Palace vs Arsenal ⭐STAR SPORTS SELECT 1 FHD✅ (28/12/2026)
-http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090639.ts
-
 ===star sport 2
 
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/4161
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Leeds United vs Fulham ⭐STAR SPORTS SELECT 2 HD✅ (👑AIRTEL 1) (19/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐STAR SPORTS SELECT 2 HD✅ (👑AIRTEL 1) (30/12/2026)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Leeds United vs Fulham ⭐StarSports Select 2 (Airtel) (19/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐StarSports Select 2 (Airtel) (30/12/2026)
 http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373201&extension=ts&play_token=J4GC1hp8Ut
 
-#EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Leeds United vs Fulham ⭐STAR SPORTS SELECT 2 HD✅ (19/12/2026)
+#EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐STAR SPORTS SELECT 2 HD✅ (30/12/2026)
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090640.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆22:00 Leeds United vs Fulham ⭐STAR SPORTS SELECT 2 (19/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆03:15 Everton vs Manchester City ⭐STAR SPORTS SELECT 2 (30/12/2026)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
 
-#EXTINF:-1 tvg-id="StarSportsSelect2.in@HD" tvg-logo="https://i.imgur.com/FtRT73R.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Sunderland vs Crystal Palace ⭐Star Sports Select 2 FHD (👑TATAPLAY) (20/12/2026)
+#EXTINF:-1 tvg-id="StarSportsSelect2.in@HD" tvg-logo="https://i.imgur.com/FtRT73R.png" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Fulham vs Arsenal ⭐Star Sports Select 2 FHD (👑TATAPLAY) (31/12/2026)
 http://mag.diamondtv.one:80/unur/rtdVDBNG2z/4161
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Sunderland vs Crystal Palace ⭐STAR SPORTS SELECT 2 HD✅ (👑AIRTEL 1) (20/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Fulham vs Arsenal ⭐STAR SPORTS SELECT 2 HD✅ (👑AIRTEL 1) (31/12/2026)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Sunderland vs Crystal Palace ⭐StarSports Select 2 (Airtel) (20/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Fulham vs Arsenal ⭐StarSports Select 2 (Airtel) (31/12/2026)
 http://nexusconnects.org:80/play/live.php?mac=00:1A:79:4F:CF:96&stream=373201&extension=ts&play_token=J4GC1hp8Ut
 
-#EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Sunderland vs Crystal Palace ⭐STAR SPORTS SELECT 2 HD✅ (20/12/2026)
+#EXTINF:-1 tvg-id="sportsstarsportsselect2hd" tvg-name="SPORTS - STAR SPORTS SELECT 2 HD" tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Fulham vs Arsenal ⭐STAR SPORTS SELECT 2 HD✅ (31/12/2026)
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1090640.ts
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆21:00 Sunderland vs Crystal Palace ⭐STAR SPORTS SELECT 2 (20/12/2026)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Qdc13L4.jpeg" group-title="⭐➡️EVENT | LIGA INGGRIS⬅️⭐",📆02:30 Fulham vs Arsenal ⭐STAR SPORTS SELECT 2 (31/12/2026)
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSS_2.m3u8
 
 
