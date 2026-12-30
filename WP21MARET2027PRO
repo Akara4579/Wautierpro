@@ -14096,6 +14096,44 @@ https://iheart-iheart80s-1-us.roku.wurl.tv/playlist.m3u8
 =====================
 PRIORITAS TAB
 =====================
+#EXTINF:-1 group-logo="https://i.imgur.com/RvobcWg.jpeg",⭐➡️VOD LOKAL PRIORITAS⬅️⭐
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9lK3S_yoWDw/maxresdefault.jpg" group-title="⭐➡️VOD LOKAL PRIORITAS⬅️⭐", PERUMAHAN LADDALAND (HORROR)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDperumahanLaddaland.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://assets-a1.kompasiana.com/items/album/2026/05/15/hq720-1-6a06a90634777c22f36538c2.jpg" group-title="⭐➡️VOD LOKAL PRIORITAS⬅️⭐", CYBERBULLYING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDcyberBullying.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/hcwgcYtO1ko/maxresdefault.jpg" group-title="⭐➡️VOD LOKAL PRIORITAS⬅️⭐", AYAH AKU MAU CERITA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDayahAkuMauCerita.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jztyS4Y4uNM/maxresdefault.jpg" group-title="⭐➡️VOD LOKAL PRIORITAS⬅️⭐", HARUSNYA HORROR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDharusnyaHorror.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jh9KJMMJ9ak/maxresdefault.jpg" group-title="⭐➡️VOD LOKAL PRIORITAS⬅️⭐", CEK KHODAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+### https://o7.so279tk.cc/file/1797530864/Iqm8buGBcxEZD362odTEPayw_il2PtWW0Vb0FBkSkhM/7806c9ec-b784-43b1-88c8-51a8b0ac090e/master.m3u8
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDcek-Khodam01.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7R4CrR67mJXfNHf38l4g6N6lyY4PUcC_zTLM0YJ6WJ4r9ZlAoPd3IM8&s=10" group-title="⭐➡️VOD LOKAL PRIORITAS⬅️⭐", YANG LAIN BOLEH HILANG ASAL KAU JANGAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDyangLainBolehHilang-AsalKauJangan.m3u8
+
+
+
+=====================
+PRIORITAS TAB
+=====================
 ⭐➡️EVENT | LIGA INGGRIS⬅️⭐
 #EXTINF:-1 group-logo="https://i.imgur.com/GFCcsw3.jpeg",⭐➡️EVENT | LIGA INGGRIS⬅️⭐
 
